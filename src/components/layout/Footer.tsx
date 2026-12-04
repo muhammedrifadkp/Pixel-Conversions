@@ -169,13 +169,21 @@ export const Footer: React.FC = () => {
         {/* Bottom Legal & Copyright */}
         <div className="pt-8 flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-neutral-500">
           <p>© {new Date().getFullYear()} Pixel Conversions. All rights reserved.</p>
-          <div className="flex items-center gap-6">
+          <div className="flex flex-wrap items-center justify-center gap-6">
             <Link href="/privacy-policy" className="hover:text-neutral-300 transition-colors">
               Privacy Policy
             </Link>
             <Link href="/terms-and-conditions" className="hover:text-neutral-300 transition-colors">
               Terms & Conditions
             </Link>
+            <a
+              href="https://www.rifad.site"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hover:text-neutral-300 transition-colors"
+            >
+              Website by Muhammed Rifad KP
+            </a>
           </div>
         </div>
       </div>
